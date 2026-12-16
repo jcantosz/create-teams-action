@@ -5,11 +5,11 @@
     "coverage": "NODE_DEV=TEST jest --coverage --coverageReporters=text"
   },
   "dependencies": {
-    "@actions/core": "^1.10.1",
+    "@actions/core": "^1.11.1",
     "@octokit/auth-app": "^6.1.1",
-    "@octokit/plugin-paginate-rest": "^9.1.4",
+    "@octokit/plugin-paginate-rest": "^9.2.2",
     "@octokit/plugin-throttling": "^8.1.3",
-    "@octokit/rest": "^20.1.0"
+    "@octokit/rest": "^20.1.2"
   },
   "devDependencies": {
     "jest": "^29.7.0"
